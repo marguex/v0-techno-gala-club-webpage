@@ -6,6 +6,18 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
-}
+  async rewrites() {
+    return [
+      {
+        source: "/do-the-dip",
+        destination: "https://7-layer-dip.vercel.app/",
+      },
+      {
+        source: "/do-the-dip/:path*",
+        destination: "https://7-layer-dip.vercel.app/:path*",
+      },
+    ];
+  },
+};
 
-export default nextConfig
+export default nextConfig;

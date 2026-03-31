@@ -14,7 +14,7 @@ import {
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "7 Layer Dip | Techno Gala Club",
+  title: "7 Layer Strategy | Techno Gala Club",
   description:
     "Our signature methodology framework for comprehensive technology transformation.",
 }
@@ -123,7 +123,7 @@ export default function SevenLayerDipPage() {
               </span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-cream leading-tight">
-              The 7 Layer Dip
+              The 7 Layer Strategy
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-cream/80 leading-relaxed">
               A comprehensive framework for technology transformation that
@@ -209,7 +209,7 @@ export default function SevenLayerDipPage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl font-bold text-charcoal">
-              Why the 7 Layer Dip?
+              Why the 7 Layer Strategy?
             </h2>
             <p className="mt-6 text-lg text-charcoal/70 leading-relaxed">
               Just like the beloved party snack, each layer builds on the last
@@ -254,7 +254,7 @@ export default function SevenLayerDipPage() {
             Ready to Start Your Transformation?
           </h2>
           <p className="mt-4 text-lg text-cream/70 max-w-2xl mx-auto">
-            Let us show you how the 7 Layer Dip methodology can work for your
+            Let us show you how the 7 Layer Strategy methodology can work for your
             organization.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">

@@ -30,9 +30,9 @@ const services = [
     accentColor: "pink" as const,
   },
   {
-    title: "Cloud Solutions",
+    title: "Strategic Planning",
     description:
-      "Strategic cloud migration and optimization services for modern businesses.",
+      "As with many things, this is easier said than done. Click to use our free guidance tool, then send us your results to guarantee traction.",
     href: "#",
     icon: <Cloud className="h-6 w-6" />,
     isExternal: true,

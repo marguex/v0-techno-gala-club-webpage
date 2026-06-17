@@ -324,7 +324,7 @@ export default function HomePage() {
 
               {/* LinkedIn */}
               <a
-                href="https://linkedin.com/company/technogalaclub"
+                href="https://linkedin.com/in/marguex"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center justify-center gap-4 p-4 rounded-xl border border-teal-light/30 hover:border-neon-lime/50 transition-colors"

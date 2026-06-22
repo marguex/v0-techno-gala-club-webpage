@@ -33,9 +33,9 @@ const services = [
     title: "Strategic Planning",
     description:
       "As with many things, this is easier said than done. Click to use our free guidance tool, then send us your results to guarantee traction.",
-    href: "#",
+    href: "/7-layer-dip",
     icon: <Map className="h-6 w-6" />,
-    isExternal: true,
+    isExternal: false,
     accentColor: "cyan" as const,
   },
   {

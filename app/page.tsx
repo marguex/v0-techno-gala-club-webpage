@@ -24,7 +24,7 @@ const services = [
     title: "7 Layer Strategy",
     description:
       "Our signature methodology framework for comprehensive technology transformation.",
-    href: "/7-layer-dip",
+    href: "/strategic-process",
     icon: <Layers className="h-6 w-6" />,
     isExternal: false,
     accentColor: "pink" as const,

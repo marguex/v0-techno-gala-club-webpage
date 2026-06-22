@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import {
   Layers,
-  Cloud,
+  Map,
   Shield,
   BarChart3,
   Code2,
@@ -34,7 +34,7 @@ const services = [
     description:
       "As with many things, this is easier said than done. Click to use our free guidance tool, then send us your results to guarantee traction.",
     href: "#",
-    icon: <Cloud className="h-6 w-6" />,
+    icon: <Map className="h-6 w-6" />,
     isExternal: true,
     accentColor: "cyan" as const,
   },

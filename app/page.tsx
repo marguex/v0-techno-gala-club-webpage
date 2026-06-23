@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import {
   Layers,
-  Cloud,
+  Map,
   Shield,
   BarChart3,
   Code2,
@@ -30,12 +30,12 @@ const services = [
     accentColor: "pink" as const,
   },
   {
-    title: "Cloud Solutions",
+    title: "Strategic Planning",
     description:
-      "Strategic cloud migration and optimization services for modern businesses.",
-    href: "#",
-    icon: <Cloud className="h-6 w-6" />,
-    isExternal: true,
+      "As with many things, this is easier said than done. Click to use our free guidance tool, then send us your results to guarantee traction.",
+    href: "/do-the-dip",
+    icon: <Map className="h-6 w-6" />,
+    isExternal: false,
     accentColor: "cyan" as const,
   },
   {
@@ -324,7 +324,7 @@ export default function HomePage() {
 
               {/* LinkedIn */}
               <a
-                href="https://linkedin.com/company/technogalaclub"
+                href="https://linkedin.com/in/marguex"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center justify-center gap-4 p-4 rounded-xl border border-teal-light/30 hover:border-neon-lime/50 transition-colors"

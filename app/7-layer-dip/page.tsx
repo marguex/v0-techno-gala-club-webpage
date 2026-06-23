@@ -138,13 +138,10 @@ export default function SevenLayerDipPage() {
       <section className="py-12 lg:py-20">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="relative">
-            {/* Vertical Line */}
-            <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-neon-pink via-neon-cyan to-neon-lime hidden md:block" />
-
-            <div className="space-y-8">
-              {layers.map((layer) => (
+            <div className="space-y-0">
+              {layers.map((layer, index) => (
+                <div key={layer.number} className="flex flex-col">
                 <div
-                  key={layer.number}
                   className="relative flex gap-6 md:gap-10"
                 >
                   {/* Layer Number */}
@@ -197,6 +194,7 @@ export default function SevenLayerDipPage() {
                       {layer.description}
                     </p>
                   </div>
+                </div>
                 </div>
               ))}
             </div>

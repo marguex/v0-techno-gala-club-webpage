@@ -3,7 +3,6 @@ import Image from "next/image"
 import { Button } from "@/components/ui/button"
 import {
   ArrowLeft,
-  ArrowDown,
   Target,
   Users,
   Workflow,
@@ -196,12 +195,6 @@ export default function SevenLayerDipPage() {
                     </p>
                   </div>
                 </div>
-                {/* Arrow connector — hidden after last item */}
-                {index < layers.length - 1 && (
-                  <div className="flex justify-start pl-5 py-1 hidden md:flex">
-                    <ArrowDown className="h-5 w-5 text-cream/25" strokeWidth={1.5} />
-                  </div>
-                )}
                 </div>
               ))}
             </div>

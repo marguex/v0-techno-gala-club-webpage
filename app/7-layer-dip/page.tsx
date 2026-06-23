@@ -139,7 +139,7 @@ export default function SevenLayerDipPage() {
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <div className="relative">
             {/* Vertical Line */}
-            <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-neon-pink via-neon-cyan to-neon-lime hidden md:block" />
+            <div className="absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-neon-pink via-neon-cyan to-neon-lime hidden md:block z-0" />
 
             <div className="space-y-8">
               {layers.map((layer) => (

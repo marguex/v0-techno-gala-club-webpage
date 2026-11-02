@@ -1,6 +1,7 @@
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { ServiceCard } from "@/components/service-card"
+import { ContactActions } from "@/components/contact-actions"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import {
@@ -14,8 +15,6 @@ import {
   Calendar,
   MapPin,
   Clock,
-  Phone,
-  Mail,
   Linkedin,
   ArrowRight,
 } from "lucide-react"
@@ -322,45 +321,15 @@ export default function HomePage() {
             <p className="mt-4 text-lg text-cream/80">
               Ready to transform your business? We would love to hear from you.
             </p>
-            <div className="mt-12 flex flex-col gap-6">
-              {/* Phone */}
-              <a
-                href="tel:+15035978879"
-                className="group flex items-center justify-center gap-4 p-4 rounded-xl border border-teal-light/30 hover:border-neon-cyan/50 transition-colors"
-              >
-                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-neon-cyan/20 text-neon-cyan group-hover:bg-neon-cyan/30 transition-colors">
-                  <Phone className="h-6 w-6" />
-                </div>
-                <div className="text-left">
-                  <div className="text-sm text-cream/60">Phone</div>
-                  <div className="text-lg font-medium text-cream">
-                    (503) 597-8879
-                  </div>
-                </div>
-              </a>
-
-              {/* Email */}
-              <a
-                href="mailto:technogala.club@gmail.com"
-                className="group flex items-center justify-center gap-4 p-4 rounded-xl border border-teal-light/30 hover:border-neon-pink/50 transition-colors"
-              >
-                <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-neon-pink/20 text-neon-pink group-hover:bg-neon-pink/30 transition-colors">
-                  <Mail className="h-6 w-6" />
-                </div>
-                <div className="text-left">
-                  <div className="text-sm text-cream/60">Email</div>
-                  <div className="text-lg font-medium text-cream">
-                    technogala.club@gmail.com
-                  </div>
-                </div>
-              </a>
+            <div className="mt-12">
+              <ContactActions />
 
               {/* LinkedIn */}
               <a
                 href="https://linkedin.com/in/marguex"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group flex items-center justify-center gap-4 p-4 rounded-xl border border-teal-light/30 hover:border-neon-lime/50 transition-colors"
+                className="group mt-6 flex items-center justify-center gap-4 rounded-xl border border-teal-light/30 p-4 transition-colors hover:border-neon-lime/50"
               >
                 <div className="flex h-12 w-12 items-center justify-center rounded-lg bg-neon-lime/20 text-neon-lime group-hover:bg-neon-lime/30 transition-colors">
                   <Linkedin className="h-6 w-6" />

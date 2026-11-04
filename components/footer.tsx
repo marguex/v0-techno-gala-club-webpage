@@ -1,24 +1,20 @@
 import Link from "next/link"
-import Image from "next/image"
 import { Linkedin, Twitter, Mail } from "lucide-react"
+import { LogoMark } from "@/components/logo-mark"
+import { AccentDivider } from "@/components/accent-divider"
 
 export function Footer() {
   return (
-    <footer className="bg-teal-dark border-t-4 border-teal">
+    <footer className="bg-teal-dark">
+      <AccentDivider className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Logo & Copyright */}
           <div className="flex flex-col items-center md:items-start gap-2">
             <Link href="/" className="flex items-center gap-3">
-              <Image
-                src="/images/tgc-pulse-icon.svg"
-                alt="Techno Gala Club pulse logo"
-                width={32}
-                height={32}
-                className="rounded-lg"
-              />
-              <span className="text-sm font-semibold text-cream">
-Techno-Gala
+              <LogoMark size={32} />
+              <span className="font-display text-sm font-semibold tracking-[-0.02em] text-cream">
+                techno gala
               </span>
             </Link>
             <p className="text-xs text-cream/60">

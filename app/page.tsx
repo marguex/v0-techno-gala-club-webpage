@@ -2,6 +2,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { ServiceCard } from "@/components/service-card"
 import { ContactActions } from "@/components/contact-actions"
+import { AccentDivider } from "@/components/accent-divider"
 import { Button } from "@/components/ui/button"
 import {
   Layers,
@@ -62,7 +63,7 @@ export default function HomePage() {
       {/* Hero / Welcome Section */}
       <section
         id="welcome"
-        className="relative min-h-screen flex items-center bg-teal pt-16"
+        className="relative min-h-screen flex items-center bg-teal-dark pt-16"
       >
         {/* Background Pattern */}
         <div className="absolute inset-0 overflow-hidden">
@@ -107,6 +108,7 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+        <AccentDivider className="absolute bottom-0 left-4 right-4 mx-auto max-w-7xl" />
       </section>
 
       {/* Tools & Services Section */}
@@ -129,7 +131,7 @@ export default function HomePage() {
       </section>
 
       {/* About Us Section */}
-      <section id="about" className="bg-teal py-20 lg:py-28">
+      <section id="about" className="bg-teal-dark py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-center">
             <div>
@@ -177,7 +179,7 @@ export default function HomePage() {
       </section>
 
       {/* Contact Section */}
-      <section id="contact" className="bg-teal py-20 lg:py-28">
+      <section id="contact" className="bg-teal-dark py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl font-bold text-cream">

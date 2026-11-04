@@ -4,18 +4,25 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Techno Gala Club Pulse palette */
-  --teal: #19D3C5;
-  --teal-dark: #17122E;
-  --teal-light: #2A2350;
-  --cream: #F7F4EF;
-  --cream-dark: #EDE9E2;
-  --charcoal: #17122E;
+  /* Techno Gala brand palette */
+  --tgc-ink: #17122E;
+  --tgc-ink-2: #2A2350;
+  --tgc-paper: #F7F4EF;
+  --tgc-stone: #EDE9E2;
+  --tgc-teal: #19D3C5;
+  --tgc-pink: #FF3EA5;
+  --tgc-yellow: #FFD93D;
 
-  /* Pulse accents */
-  --neon-pink: #FF3EA5;
-  --neon-cyan: #19D3C5;
-  --neon-lime: #FFD93D;
+  /* Compatibility aliases for existing components */
+  --teal: var(--tgc-teal);
+  --teal-dark: var(--tgc-ink);
+  --teal-light: var(--tgc-ink-2);
+  --cream: var(--tgc-paper);
+  --cream-dark: var(--tgc-stone);
+  --charcoal: var(--tgc-ink);
+  --neon-pink: var(--tgc-pink);
+  --neon-cyan: var(--tgc-teal);
+  --neon-lime: var(--tgc-yellow);
   
   /* Semantic tokens */
   --background: var(--teal-dark);
@@ -89,7 +96,7 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-space-mono), 'Space Mono', monospace;
+  --font-sans: var(--font-inter), 'Inter', sans-serif;
   --font-mono: var(--font-space-mono), 'Space Mono', monospace;
   --font-display: var(--font-unbounded), 'Unbounded', sans-serif;
   
@@ -156,6 +163,13 @@
   h3 {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
+  }
+  .eyebrow,
+  .label {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
   }
   button,
   a {

@@ -18,7 +18,7 @@
   --neon-lime: #FFD93D;
   
   /* Semantic tokens */
-  --background: var(--teal);
+  --background: var(--teal-dark);
   --foreground: var(--cream);
   --card: var(--cream);
   --card-foreground: var(--charcoal);

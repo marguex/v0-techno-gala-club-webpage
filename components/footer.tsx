@@ -4,7 +4,7 @@ import { Linkedin, Twitter, Mail } from "lucide-react"
 
 export function Footer() {
   return (
-    <footer className="bg-teal-dark border-t border-teal-light/20">
+    <footer className="bg-teal-dark border-t-4 border-teal">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12">
         <div className="flex flex-col md:flex-row items-center justify-between gap-6">
           {/* Logo & Copyright */}

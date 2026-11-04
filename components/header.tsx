@@ -39,8 +39,8 @@ export function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3">
             <Image
-              src="/images/logo-icon.jpg"
-              alt="Techno Gala Club logo"
+              src="/images/tgc-pulse-icon.svg"
+              alt="Techno Gala Club pulse logo"
               width={40}
               height={40}
               className="rounded-lg"

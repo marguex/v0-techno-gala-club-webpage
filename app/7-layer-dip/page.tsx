@@ -94,7 +94,7 @@ export default function SevenLayerDipPage() {
             </Link>
             <Link href="/" className="flex items-center gap-3">
               <Image
-                src="/images/logo-icon.jpg"
+                src="/images/tgc-pulse-icon.svg"
                 alt="Techno-Gala logo"
                 width={32}
                 height={32}

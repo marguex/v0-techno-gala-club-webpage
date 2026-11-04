@@ -8,6 +8,8 @@ import {
   BarChart3,
   Users,
   Linkedin,
+  Timer,
+  Compass,
 } from "lucide-react"
 
 const services = [
@@ -34,6 +36,22 @@ const services = [
     icon: <Layers className="h-6 w-6" />,
     accentColor: "lime" as const,
   },
+  {
+    title: "TRY ME - Time Tracker for Contracts",
+    description:
+      "A vibe-coded tool to help manage time and goal prioritization across multiple key projects.",
+    href: "https://billy-timer.vercel.app",
+    icon: <Timer className="h-6 w-6" />,
+    accentColor: "cyan" as const,
+  },
+  {
+    title: "TRY ME - Strategic Planning Tool",
+    description:
+      "Dip into your next big break with this guided strategy planning tool that will guac your world and help you get to the meat of your problems.",
+    href: "https://dip.technogala.club",
+    icon: <Compass className="h-6 w-6" />,
+    accentColor: "pink" as const,
+  },
 ]
 
 export default function HomePage() {
@@ -56,7 +74,7 @@ export default function HomePage() {
           <div className="max-w-3xl">
             <div className="mb-6 inline-flex items-center rounded-full border border-neon-cyan/30 bg-neon-cyan/10 px-4 py-1.5">
               <span className="text-sm font-medium text-neon-cyan">
-                Technology Consultation
+                Technology Activation
               </span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-cream leading-tight text-balance">

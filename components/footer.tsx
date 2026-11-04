@@ -11,8 +11,8 @@ export function Footer() {
           <div className="flex flex-col items-center md:items-start gap-2">
             <Link href="/" className="flex items-center gap-3">
               <Image
-                src="/images/logo-icon.jpg"
-                alt="Techno Gala Club logo"
+                src="/images/tgc-pulse-icon.svg"
+                alt="Techno Gala Club pulse logo"
                 width={32}
                 height={32}
                 className="rounded-lg"
@@ -71,7 +71,7 @@ Techno-Gala
               <Twitter className="h-5 w-5" />
             </a>
             <a
-              href="mailto:hello@technogalaclub.com"
+              href="mailto:hello@technogala.club"
               className="text-cream/60 hover:text-neon-cyan transition-colors"
               aria-label="Email"
             >

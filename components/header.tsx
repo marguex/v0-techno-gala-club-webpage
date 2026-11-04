@@ -2,8 +2,8 @@
 
 import { useState, useEffect } from "react"
 import Link from "next/link"
-import Image from "next/image"
 import { Menu, X } from "lucide-react"
+import { LogoMark } from "@/components/logo-mark"
 import { Button } from "@/components/ui/button"
 
 const navLinks = [
@@ -38,15 +38,9 @@ export function Header() {
         <div className="flex h-16 items-center justify-between">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3">
-            <Image
-              src="/images/logo-icon.jpg"
-              alt="Techno Gala Club logo"
-              width={40}
-              height={40}
-              className="rounded-lg"
-            />
-            <span className="text-lg font-semibold text-cream">
-              Techno Gala Club
+            <LogoMark size={40} />
+            <span className="font-display text-[17px] font-semibold tracking-[-0.02em] text-cream">
+              techno gala
             </span>
           </Link>
 
@@ -67,24 +61,35 @@ export function Header() {
           <div className="hidden md:block">
             <Button
               asChild
-              className="bg-neon-pink text-white hover:bg-neon-pink/90 shadow-lg shadow-neon-pink/25"
+              className="bg-neon-pink text-charcoal hover:bg-neon-pink/90 shadow-lg shadow-neon-pink/25"
             >
-              <a href="#contact">Get in Touch</a>
+              <a href="https://calendar.app.google/GzYZSZmY34RLR8FF7" target="_blank" rel="noopener noreferrer">Book a free 30-minute call</a>
             </Button>
           </div>
 
-          {/* Mobile Menu Button */}
-          <button
-            className="md:hidden text-cream"
-            onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label="Toggle menu"
-          >
-            {isMobileMenuOpen ? (
-              <X className="h-6 w-6" />
-            ) : (
-              <Menu className="h-6 w-6" />
-            )}
-          </button>
+          {/* Mobile CTA and menu */}
+          <div className="flex items-center gap-3 md:hidden">
+            <a
+              href="https://calendar.app.google/GzYZSZmY34RLR8FF7"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs font-semibold text-neon-pink"
+            >
+              Book a call
+            </a>
+            <button
+              className="text-cream"
+              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+              aria-label="Toggle menu"
+              aria-expanded={isMobileMenuOpen}
+            >
+              {isMobileMenuOpen ? (
+                <X className="h-6 w-6" />
+              ) : (
+                <Menu className="h-6 w-6" />
+              )}
+            </button>
+          </div>
         </div>
 
         {/* Mobile Navigation */}

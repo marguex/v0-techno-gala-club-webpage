@@ -5,8 +5,9 @@ import { Card, CardContent } from "@/components/ui/card"
 interface ServiceCardProps {
   title: string
   description: string
-  href: string
+  href?: string
   icon: React.ReactNode
+  price?: string
   isExternal?: boolean
   accentColor?: "pink" | "cyan" | "lime"
 }
@@ -16,6 +17,7 @@ export function ServiceCard({
   description,
   href,
   icon,
+  price,
   isExternal = false,
   accentColor = "cyan",
 }: ServiceCardProps) {
@@ -31,15 +33,7 @@ export function ServiceCard({
     lime: "bg-neon-lime/10 text-neon-lime",
   }
 
-  const CardWrapper = isExternal ? "a" : Link
-
-  return (
-    <CardWrapper
-      href={href}
-      target={isExternal ? "_blank" : undefined}
-      rel={isExternal ? "noopener noreferrer" : undefined}
-      className="group block"
-    >
+  const cardContent = (
       <Card
         className={`h-full border-charcoal/10 bg-cream transition-all duration-300 hover:shadow-xl hover:-translate-y-1 ${accentClasses[accentColor]}`}
       >
@@ -53,21 +47,28 @@ export function ServiceCard({
           <p className="mb-4 text-sm text-charcoal/70 leading-relaxed">
             {description}
           </p>
-          <div className="flex items-center gap-2 text-sm font-medium text-teal group-hover:text-neon-pink transition-colors">
-            {isExternal ? (
-              <>
-                Visit Site
-                <ExternalLink className="h-4 w-4" />
-              </>
-            ) : (
-              <>
-                Learn More
-                <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </>
-            )}
-          </div>
+          {price ? (
+            <div className="text-sm font-semibold text-teal">{price}</div>
+          ) : null}
+          {href ? (
+            <div className="mt-4 flex items-center gap-2 text-sm font-medium text-teal group-hover:text-neon-pink transition-colors">
+              Learn More
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+            </div>
+          ) : null}
         </CardContent>
       </Card>
-    </CardWrapper>
+    )
+
+  if (!href) return <div className="group block">{cardContent}</div>
+
+  return isExternal ? (
+    <a href={href} target="_blank" rel="noopener noreferrer" className="group block">
+      {cardContent}
+    </a>
+  ) : (
+    <Link href={href} className="group block">
+      {cardContent}
+    </Link>
   )
 }

@@ -1,6 +1,6 @@
 import Link from "next/link"
-import Image from "next/image"
 import { Button } from "@/components/ui/button"
+import { LogoMark } from "@/components/logo-mark"
 import {
   ArrowLeft,
   Target,
@@ -80,7 +80,7 @@ const layers = [
 
 export default function SevenLayerDipPage() {
   return (
-    <div className="min-h-screen bg-teal">
+    <div className="min-h-screen bg-teal-dark">
       {/* Header */}
       <header className="sticky top-0 z-50 bg-teal-dark/95 backdrop-blur-sm border-b border-teal-light/20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -90,18 +90,12 @@ export default function SevenLayerDipPage() {
               className="flex items-center gap-2 text-cream/80 hover:text-neon-cyan transition-colors"
             >
               <ArrowLeft className="h-5 w-5" />
-              <span className="text-sm font-medium">Back to Home</span>
+              <span className="text-sm font-medium">Back to techno gala</span>
             </Link>
             <Link href="/" className="flex items-center gap-3">
-              <Image
-                src="/images/logo-icon.jpg"
-                alt="Techno Gala Club logo"
-                width={32}
-                height={32}
-                className="rounded-lg"
-              />
-              <span className="text-sm font-semibold text-cream">
-                Techno Gala Club
+              <LogoMark size={32} />
+              <span className="font-display text-sm font-semibold tracking-[-0.02em] text-cream">
+                techno gala
               </span>
             </Link>
           </div>
@@ -126,9 +120,8 @@ export default function SevenLayerDipPage() {
               The 7 Layer Strategy
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-cream/80 leading-relaxed">
-              A comprehensive framework for technology transformation that
-              ensures every aspect of your digital journey is thoughtfully
-              planned and executed.
+              A practical framework for helping growing teams scale AI with
+              clear operations, measurable outcomes, and people-centered change.
             </p>
           </div>
         </div>

@@ -13,8 +13,8 @@ const contactDetails = [
   },
   {
     label: "Email",
-    value: "technogala.club@gmail.com",
-    copyValue: "technogala.club@gmail.com",
+    value: "hello@technogala.club",
+    copyValue: "hello@technogala.club",
     icon: Mail,
     accent: "pink",
   },

@@ -2,50 +2,48 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { ServiceCard } from "@/components/service-card"
 import { ContactActions } from "@/components/contact-actions"
+import { AccentDivider } from "@/components/accent-divider"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent } from "@/components/ui/card"
 import {
   Layers,
-  Map,
   BarChart3,
-  Code2,
-  Lightbulb,
+  Users,
+  Linkedin,
   Timer,
   Compass,
-  Calendar,
-  MapPin,
-  Clock,
-  Linkedin,
-  ArrowRight,
 } from "lucide-react"
 
 const services = [
   {
-    title: "7 Layer Strategy",
+    title: "AI Scaling Diagnostic",
     description:
-      "Our signature methodology framework for comprehensive technology transformation.",
-    href: "/7-layer-dip",
-    icon: <Layers className="h-6 w-6" />,
-    isExternal: false,
+      "A 2-week review of how your team uses AI, ending in a ranked plan, clear metrics and a roadmap.",
+    price: "From $3,500",
+    icon: <BarChart3 className="h-6 w-6" />,
     accentColor: "pink" as const,
   },
   {
-    title: "Strategic Planning",
+    title: "Fractional Ops & Product Lead",
     description:
-      "As with many things, this is easier said than done. Click to use our free guidance tool, then send us your results to guarantee traction.",
-    href: "/do-the-dip",
-    icon: <Map className="h-6 w-6" />,
-    isExternal: false,
+      "Hands-on leadership to run the plan: priorities, team coordination, AI rollout and change management.",
+    price: "From $10,000/month",
+    icon: <Users className="h-6 w-6" />,
     accentColor: "cyan" as const,
+  },
+  {
+    title: "The 7 Layer Dip",
+    description: "My method for scaling with AI, layer by layer.",
+    href: "/7-layer-dip",
+    icon: <Layers className="h-6 w-6" />,
+    accentColor: "lime" as const,
   },
   {
     title: "TRY ME - Time Tracker for Contracts",
     description:
-      "A Vibe coded tool to help manage time and goal prioritization across multiple key projects.",
+      "A vibe-coded tool to help manage time and goal prioritization across multiple key projects.",
     href: "https://billy-timer.vercel.app",
     icon: <Timer className="h-6 w-6" />,
-    isExternal: true,
-    accentColor: "lime" as const,
+    accentColor: "cyan" as const,
   },
   {
     title: "TRY ME - Strategic Planning Tool",
@@ -53,59 +51,7 @@ const services = [
       "Dip into your next big break with this guided strategy planning tool that will guac your world and help you get to the meat of your problems.",
     href: "https://dip.technogala.club",
     icon: <Compass className="h-6 w-6" />,
-    isExternal: true,
     accentColor: "pink" as const,
-  },
-  {
-    title: "Data Analytics",
-    description:
-      "Turn your data into actionable insights that drive business growth.",
-    href: "#",
-    icon: <BarChart3 className="h-6 w-6" />,
-    isExternal: true,
-    accentColor: "cyan" as const,
-  },
-  {
-    title: "Custom Development",
-    description:
-      "Bespoke software solutions tailored to your unique business needs.",
-    href: "#",
-    icon: <Code2 className="h-6 w-6" />,
-    isExternal: true,
-    accentColor: "pink" as const,
-  },
-  {
-    title: "Innovation Consulting",
-    description:
-      "Stay ahead of the curve with forward-thinking technology strategies.",
-    href: "#",
-    icon: <Lightbulb className="h-6 w-6" />,
-    isExternal: true,
-    accentColor: "lime" as const,
-  },
-]
-
-const upcomingEvents = [
-  {
-    title: "2027 OMDIS Innovation Summit",
-    date: "February 17-18, 2027",
-    time: "Two-day summit",
-    location: "North American Aerospace Museum",
-    description:
-      "Connect with innovators and industry leaders shaping the future of technology.",
-    href: undefined,
-  },
-]
-
-const pastEvents = [
-  {
-    title: "2026 OMDIS Innovation Summit",
-    date: "2026",
-    time: "Summit concluded",
-    location: "Online event",
-    description:
-      "Explore highlights and insights from the 2026 OMDIS Innovation Summit.",
-    href: "https://luma.com/9ksz54mz",
   },
 ]
 
@@ -117,7 +63,7 @@ export default function HomePage() {
       {/* Hero / Welcome Section */}
       <section
         id="welcome"
-        className="relative min-h-screen flex items-center bg-teal pt-16"
+        className="relative min-h-screen flex items-center bg-teal-dark pt-16"
       >
         {/* Background Pattern */}
         <div className="absolute inset-0 overflow-hidden">
@@ -129,17 +75,17 @@ export default function HomePage() {
           <div className="max-w-3xl">
             <div className="mb-6 inline-flex items-center rounded-full border border-neon-cyan/30 bg-neon-cyan/10 px-4 py-1.5">
               <span className="text-sm font-medium text-neon-cyan">
-                Technology Consultation
+                Technology Activation
               </span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-cream leading-tight text-balance">
-              Navigate the Future of{" "}
-              <span className="text-neon-pink">Technology</span>
+              AI everywhere, but progress nowhere?{" "}
+              <span className="text-neon-pink">Let&apos;s fix that.</span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-cream/80 leading-relaxed max-w-2xl">
-              Techno Gala Club is your trusted partner in digital
-              transformation. We help businesses harness the power of technology
-              to innovate, grow, and thrive.
+              Operations and product leader for growing teams. I sort priorities,
+              set the metrics, and get people using AI together, with compliance
+              built in.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4">
               <Button
@@ -147,9 +93,8 @@ export default function HomePage() {
                 size="lg"
                 className="bg-neon-pink text-white hover:bg-neon-pink/90 shadow-lg shadow-neon-pink/25"
               >
-                <a href="#services">
-                  Explore Services
-                  <ArrowRight className="ml-2 h-5 w-5" />
+                <a href="https://calendar.app.google/GzYZSZmY34RLR8FF7" target="_blank" rel="noopener noreferrer">
+                  Book a free 30-minute call
                 </a>
               </Button>
               <Button
@@ -158,11 +103,12 @@ export default function HomePage() {
                 size="lg"
                 className="border-cream/30 text-cream hover:bg-cream/10 hover:text-cream"
               >
-                <a href="#contact">Contact Us</a>
+                <a href="/7-layer-dip">See how I work</a>
               </Button>
             </div>
           </div>
         </div>
+        <AccentDivider className="absolute bottom-0 left-4 right-4 mx-auto max-w-7xl" />
       </section>
 
       {/* Tools & Services Section */}
@@ -173,8 +119,7 @@ export default function HomePage() {
               Tools & Services
             </h2>
             <p className="mt-4 text-lg text-charcoal/70 max-w-2xl mx-auto">
-              From strategic consulting to hands-on implementation, we offer
-              comprehensive technology solutions.
+              Two ways to work together, plus the method behind the work.
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -186,36 +131,31 @@ export default function HomePage() {
       </section>
 
       {/* About Us Section */}
-      <section id="about" className="bg-teal py-20 lg:py-28">
+      <section id="about" className="bg-teal-dark py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-center">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold text-cream">
-                About Us
+                About Marguex
               </h2>
               <p className="mt-6 text-lg text-cream/80 leading-relaxed">
-                At Techno Gala Club, we believe technology should empower, not
-                overwhelm. Founded with a passion for bridging the gap between
-                complex tech and real-world business needs, we bring decades of
-                combined experience to every engagement.
+                I&apos;m Marguex Gala, an operations and product leader who has spent the last decade making complicated things work, especially where technology, people, and compliance collide.
               </p>
               <p className="mt-4 text-lg text-cream/80 leading-relaxed">
-                Our team of experts specializes in translating technical
-                possibilities into tangible business outcomes. We are not just
-                consultants; we are partners invested in your success.
+                I help mid-sized teams use AI with intent: aligning leadership, setting measurable priorities, and building workflows people can actually follow.
               </p>
               <div className="mt-8 grid grid-cols-3 gap-8">
                 <div>
-                  <div className="text-3xl font-bold text-neon-cyan">50+</div>
-                  <div className="text-sm text-cream/60">Projects Delivered</div>
+                  <div className="text-3xl font-bold text-neon-cyan">10+</div>
+                  <div className="text-sm text-cream/60">Years in operations</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-bold text-neon-pink">10+</div>
-                  <div className="text-sm text-cream/60">Years Experience</div>
+                  <div className="text-3xl font-bold text-neon-pink">AI</div>
+                  <div className="text-sm text-cream/60">Scaling with intent</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-bold text-neon-lime">100%</div>
-                  <div className="text-sm text-cream/60">Client Focused</div>
+                  <div className="text-3xl font-bold text-neon-lime">7</div>
+                  <div className="text-sm text-cream/60">Layers to scale</div>
                 </div>
               </div>
             </div>
@@ -238,88 +178,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Events Section */}
-      <section id="events" className="bg-cream py-20 lg:py-28">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl sm:text-4xl font-bold text-charcoal">
-              Events
-            </h2>
-            <p className="mt-4 text-lg text-charcoal/70 max-w-2xl mx-auto">
-              Join us for workshops, summits, and networking opportunities.
-            </p>
-          </div>
-
-          <div className="space-y-12">
-            {[
-              { heading: "Upcoming Events", items: upcomingEvents },
-              { heading: "Past Events", items: pastEvents },
-            ].map(({ heading, items }) => (
-              <div key={heading}>
-                <h3 className="mb-6 text-2xl font-bold text-charcoal">
-                  {heading}
-                </h3>
-                <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                  {items.map((event) => {
-                    const eventCard = (
-                      <Card className="h-full border-charcoal/10 bg-white hover:shadow-lg transition-shadow">
-                        <CardContent className="p-6">
-                          <div className="mb-4 inline-flex items-center rounded-full bg-teal/10 px-3 py-1">
-                            <Calendar className="h-4 w-4 text-teal mr-2" />
-                            <span className="text-sm font-medium text-teal">
-                              {event.date}
-                            </span>
-                          </div>
-                          <h4 className="text-xl font-semibold text-charcoal mb-2">
-                            {event.title}
-                          </h4>
-                          <p className="text-charcoal/70 text-sm mb-4 leading-relaxed">
-                            {event.description}
-                          </p>
-                          <div className="flex flex-col gap-2 text-sm text-charcoal/60">
-                            <div className="flex items-center gap-2">
-                              <Clock className="h-4 w-4" />
-                              {event.time}
-                            </div>
-                            <div className="flex items-center gap-2">
-                              <MapPin className="h-4 w-4" />
-                              {event.location}
-                            </div>
-                          </div>
-                        </CardContent>
-                      </Card>
-                    )
-
-                    return event.href ? (
-                      <a
-                        key={event.title}
-                        href={event.href}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="block"
-                      >
-                        {eventCard}
-                      </a>
-                    ) : (
-                      <div key={event.title}>{eventCard}</div>
-                    )
-                  })}
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Contact Section */}
-      <section id="contact" className="bg-teal py-20 lg:py-28">
+      <section id="contact" className="bg-teal-dark py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mx-auto text-center">
             <h2 className="text-3xl sm:text-4xl font-bold text-cream">
               Get in Touch
             </h2>
             <p className="mt-4 text-lg text-cream/80">
-              Ready to transform your business? We would love to hear from you.
+              Tell me what you&apos;re trying to change, where it&apos;s stuck, and what better would look like.
             </p>
             <div className="mt-12">
               <ContactActions />
@@ -337,7 +204,7 @@ export default function HomePage() {
                 <div className="text-left">
                   <div className="text-sm text-cream/60">LinkedIn</div>
                   <div className="text-lg font-medium text-cream">
-                    Connect with us
+                    Connect with Marguex
                   </div>
                 </div>
               </a>

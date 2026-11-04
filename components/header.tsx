@@ -46,7 +46,7 @@ export function Header() {
               className="rounded-lg"
             />
             <span className="text-lg font-semibold text-cream">
-              Techno Gala Club
+Techno-Gala
             </span>
           </Link>
 

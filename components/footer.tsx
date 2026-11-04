@@ -18,7 +18,7 @@ export function Footer() {
                 className="rounded-lg"
               />
               <span className="text-sm font-semibold text-cream">
-                Techno Gala Club
+Techno-Gala
               </span>
             </Link>
             <p className="text-xs text-cream/60">

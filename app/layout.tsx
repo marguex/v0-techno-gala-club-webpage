@@ -7,8 +7,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: 'Techno Gala Club | Technology Consultation',
-  description: 'Expert technology consultation services to help your business thrive in the digital age.',
+  title: 'Techno-Gala | AI scaling for mid-sized and regulated teams',
+  description: 'Marguex Gala helps mid-sized teams turn scattered AI use into coordinated, measurable scale, even in lab and health settings. Book a free 30-minute call.',
   icons: {
     icon: [
       {

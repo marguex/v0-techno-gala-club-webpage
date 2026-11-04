@@ -90,18 +90,18 @@ export default function SevenLayerDipPage() {
               className="flex items-center gap-2 text-cream/80 hover:text-neon-cyan transition-colors"
             >
               <ArrowLeft className="h-5 w-5" />
-              <span className="text-sm font-medium">Back to Home</span>
+              <span className="text-sm font-medium">Back to Techno-Gala</span>
             </Link>
             <Link href="/" className="flex items-center gap-3">
               <Image
                 src="/images/logo-icon.jpg"
-                alt="Techno Gala Club logo"
+                alt="Techno-Gala logo"
                 width={32}
                 height={32}
                 className="rounded-lg"
               />
               <span className="text-sm font-semibold text-cream">
-                Techno Gala Club
+Techno-Gala
               </span>
             </Link>
           </div>
@@ -126,9 +126,8 @@ export default function SevenLayerDipPage() {
               The 7 Layer Strategy
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-cream/80 leading-relaxed">
-              A comprehensive framework for technology transformation that
-              ensures every aspect of your digital journey is thoughtfully
-              planned and executed.
+              A practical framework for helping growing teams scale AI with
+              clear operations, measurable outcomes, and people-centered change.
             </p>
           </div>
         </div>

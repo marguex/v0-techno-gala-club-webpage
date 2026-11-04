@@ -63,14 +63,16 @@ export function Header() {
               asChild
               className="bg-neon-pink text-charcoal hover:bg-neon-pink/90 shadow-lg shadow-neon-pink/25"
             >
-              <a href="#contact">Book a free 30-minute call</a>
+              <a href="https://calendar.app.google/GzYZSZmY34RLR8FF7" target="_blank" rel="noopener noreferrer">Book a free 30-minute call</a>
             </Button>
           </div>
 
           {/* Mobile CTA and menu */}
           <div className="flex items-center gap-3 md:hidden">
             <a
-              href="#contact"
+              href="https://calendar.app.google/GzYZSZmY34RLR8FF7"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-xs font-semibold text-neon-pink"
             >
               Book a call

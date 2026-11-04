@@ -4,18 +4,18 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Techno Gala Club Brand Colors */
-  --teal: #005F6B;
-  --teal-dark: #004851;
-  --teal-light: #007A8A;
-  --cream: #FDF8F3;
-  --cream-dark: #F5EDE4;
-  --charcoal: #1A2E35;
-  
-  /* Neon Accents */
-  --neon-pink: #FF2D92;
-  --neon-cyan: #00F5FF;
-  --neon-lime: #BFFF00;
+  /* Techno Gala Club Pulse palette */
+  --teal: #19D3C5;
+  --teal-dark: #17122E;
+  --teal-light: #2A2350;
+  --cream: #F7F4EF;
+  --cream-dark: #EDE9E2;
+  --charcoal: #17122E;
+
+  /* Pulse accents */
+  --neon-pink: #FF3EA5;
+  --neon-cyan: #19D3C5;
+  --neon-lime: #FFD93D;
   
   /* Semantic tokens */
   --background: var(--teal);
@@ -42,7 +42,7 @@
   --chart-3: var(--neon-lime);
   --chart-4: var(--teal-light);
   --chart-5: var(--cream);
-  --radius: 0.5rem;
+  --radius: 0.625rem;
   --sidebar: var(--teal-dark);
   --sidebar-foreground: var(--cream);
   --sidebar-primary: var(--neon-pink);
@@ -89,8 +89,9 @@
 }
 
 @theme inline {
-  --font-sans: 'Geist', 'Geist Fallback';
-  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --font-sans: var(--font-space-mono), 'Space Mono', monospace;
+  --font-mono: var(--font-space-mono), 'Space Mono', monospace;
+  --font-display: var(--font-unbounded), 'Unbounded', sans-serif;
   
   /* Brand colors for direct use */
   --color-teal: var(--teal);
@@ -149,5 +150,15 @@
   }
   body {
     @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+  button,
+  a {
+    font-family: var(--font-sans);
   }
 }

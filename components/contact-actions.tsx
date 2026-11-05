@@ -41,14 +41,8 @@ export function ContactActions() {
             ? "hover:border-neon-cyan/50 bg-neon-cyan/20 text-neon-cyan group-hover:bg-neon-cyan/30"
             : "hover:border-neon-pink/50 bg-neon-pink/20 text-neon-pink group-hover:bg-neon-pink/30"
 
-        return (
-          <button
-            key={label}
-            type="button"
-            onClick={() => copyContact(label, copyValue)}
-            className={`group flex items-center justify-center gap-4 rounded-xl border border-teal-light/30 p-4 text-left transition-colors ${accentClasses.split(" ").find((className) => className.startsWith("hover:border"))}`}
-            aria-label={`Copy ${label.toLowerCase()} ${value}`}
-          >
+        const content = (
+          <>
             <div
               className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-lg transition-colors ${accentClasses.split(" ").filter((className) => !className.startsWith("hover:border")).join(" ")}`}
             >
@@ -60,6 +54,29 @@ export function ContactActions() {
                 {copied === label ? "Copied" : value}
               </div>
             </div>
+          </>
+        )
+
+        const className = `group flex items-center justify-center gap-4 rounded-xl border border-teal-light/30 p-4 text-left transition-colors ${accentClasses.split(" ").find((className) => className.startsWith("hover:border"))}`
+
+        return label === "Email" ? (
+          <a
+            key={label}
+            href={`mailto:${copyValue}`}
+            className={className}
+            aria-label={`Email ${value}`}
+          >
+            {content}
+          </a>
+        ) : (
+          <button
+            key={label}
+            type="button"
+            onClick={() => copyContact(label, copyValue)}
+            className={className}
+            aria-label={`Copy ${label.toLowerCase()} ${value}`}
+          >
+            {content}
           </button>
         )
       })}

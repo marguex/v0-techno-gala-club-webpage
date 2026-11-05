@@ -22,8 +22,23 @@ const unbounded = Unbounded({
 export const metadata: Metadata = {
   title: 'Techno Gala | AI scaling for mid-sized and regulated teams',
   description: 'Techno Gala helps mid-sized teams turn scattered AI use into coordinated, measurable scale, even in lab and health settings. Book a free 30-minute call.',
+  openGraph: {
+    title: 'Techno Gala | AI scaling for mid-sized and regulated teams',
+    description: 'Techno Gala helps mid-sized teams turn scattered AI use into coordinated, measurable scale, even in lab and health settings. Book a free 30-minute call.',
+    images: [{ url: '/og-image.png', width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Techno Gala | AI scaling for mid-sized and regulated teams',
+    description: 'Techno Gala helps mid-sized teams turn scattered AI use into coordinated, measurable scale, even in lab and health settings. Book a free 30-minute call.',
+    images: ['/og-image.png'],
+  },
   icons: {
-    icon: '/icon.svg',
+    icon: [
+      { url: '/icon.svg' },
+      { url: '/favicon.ico', sizes: 'any' },
+    ],
+    apple: '/apple-touch-icon.png',
   },
 }
 

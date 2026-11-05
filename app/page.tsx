@@ -15,6 +15,7 @@ import {
 
 const services = [
   {
+    hidden: false,
     title: "AI Scaling Diagnostic",
     description:
       "A 2-week review of how your team uses AI, ending in a ranked plan, clear metrics and a roadmap.",
@@ -23,6 +24,7 @@ const services = [
     accentColor: "pink" as const,
   },
   {
+    hidden: false,
     title: "Fractional Ops & Product Lead",
     description:
       "Hands-on leadership to run the plan: priorities, team coordination, AI rollout and change management.",
@@ -31,6 +33,7 @@ const services = [
     accentColor: "cyan" as const,
   },
   {
+    hidden: false,
     title: "The 7 Layer Dip",
     description: "My method for scaling with AI, layer by layer.",
     href: "/7-layer-dip",
@@ -38,6 +41,7 @@ const services = [
     accentColor: "lime" as const,
   },
   {
+    hidden: true,
     title: "TRY ME - Time Tracker for Contracts",
     description:
       "A vibe-coded tool to help manage time and goal prioritization across multiple key projects.",
@@ -46,6 +50,7 @@ const services = [
     accentColor: "cyan" as const,
   },
   {
+    hidden: true,
     title: "TRY ME - Strategic Planning Tool",
     description:
       "Dip into your next big break with this guided strategy planning tool that will guac your world and help you get to the meat of your problems.",
@@ -75,7 +80,7 @@ export default function HomePage() {
           <div className="max-w-3xl">
             <div className="mb-6 inline-flex items-center rounded-full border border-neon-cyan/30 bg-neon-cyan/10 px-4 py-1.5">
               <span className="text-sm font-medium text-neon-cyan">
-                Technology Activation
+                AI scaling for growing teams
               </span>
             </div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-cream leading-tight text-balance">
@@ -123,9 +128,9 @@ export default function HomePage() {
             </p>
           </div>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((service) => (
-              <ServiceCard key={service.title} {...service} />
-            ))}
+          {services.filter((service) => !service.hidden).map((service) => (
+            <ServiceCard key={service.title} {...service} />
+          ))}
           </div>
         </div>
       </section>

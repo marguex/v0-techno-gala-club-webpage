@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { Linkedin, Twitter, Mail } from "lucide-react"
+import { Linkedin, Mail } from "lucide-react"
 import { LogoMark } from "@/components/logo-mark"
 import { AccentDivider } from "@/components/accent-divider"
 
@@ -18,7 +18,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="text-xs text-cream/60">
-              &copy; {new Date().getFullYear()} Techno Gala Club. All rights reserved.
+              © 2026 Techno Gala. All rights reserved.
             </p>
           </div>
 
@@ -37,12 +37,6 @@ export function Footer() {
               About
             </a>
             <a
-              href="#events"
-              className="text-sm text-cream/70 hover:text-neon-cyan transition-colors"
-            >
-              Events
-            </a>
-            <a
               href="#contact"
               className="text-sm text-cream/70 hover:text-neon-cyan transition-colors"
             >
@@ -53,18 +47,11 @@ export function Footer() {
           {/* Social Links */}
           <div className="flex items-center gap-4">
             <a
-              href="#"
+              href="https://www.linkedin.com/in/marguex"
               className="text-cream/60 hover:text-neon-cyan transition-colors"
               aria-label="LinkedIn"
             >
               <Linkedin className="h-5 w-5" />
-            </a>
-            <a
-              href="#"
-              className="text-cream/60 hover:text-neon-cyan transition-colors"
-              aria-label="Twitter"
-            >
-              <Twitter className="h-5 w-5" />
             </a>
             <a
               href="mailto:hello@technogala.club"

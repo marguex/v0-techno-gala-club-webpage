@@ -141,26 +141,26 @@ export default function HomePage() {
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-center">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold text-cream">
-                About Marguex
+                About Our Founder
               </h2>
               <p className="mt-6 text-lg text-cream/80 leading-relaxed">
-                I&apos;m Marguex Gala, an operations and product leader who has spent the last decade making complicated things work, especially where technology, people, and compliance collide.
+                I&apos;m Marguex Gala, an operations and product leader who has spent the last 16 years building unique systems to make complicated things work simply, especially where innovation and compliance collide. My career journey has taken me through education, neuro-biochemistry, robotics, custom software orchestration, global life sciences innovation, and family business consulting. Through each new vertical, I ask the same thing - how can we do this better?
               </p>
               <p className="mt-4 text-lg text-cream/80 leading-relaxed">
-                I help mid-sized teams use AI with intent: aligning leadership, setting measurable priorities, and building workflows people can actually follow.
+                Now, I help mid-sized teams use AI with intent: aligning leadership with the company; building workflows people can actually follow; and getting &quot;the right people in the right seats&quot; so your team begins to use AI to augment their impact in a common direction, rather than using it to write you 40 page briefs that exacerbate on your migraines.
               </p>
               <div className="mt-8 grid grid-cols-3 gap-8">
                 <div>
-                  <div className="text-3xl font-bold text-neon-cyan">10+</div>
-                  <div className="text-sm text-cream/60">Years in operations</div>
+                  <div className="text-3xl font-bold text-neon-cyan">12</div>
+                  <div className="text-sm text-cream/60">Years in technology operations</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-bold text-neon-pink">AI</div>
-                  <div className="text-sm text-cream/60">Scaling with intent</div>
+                  <div className="text-3xl font-bold text-neon-pink">7</div>
+                  <div className="text-sm text-cream/60">Years driving Functional AI</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-bold text-neon-lime">7</div>
-                  <div className="text-sm text-cream/60">Layers to scale</div>
+                  <div className="text-3xl font-bold text-neon-lime">4</div>
+                  <div className="text-sm text-cream/60">Active Clients</div>
                 </div>
               </div>
             </div>

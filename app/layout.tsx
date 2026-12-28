@@ -1,22 +1,25 @@
 import type { Metadata } from 'next'
-import { Inter, Space_Mono, Unbounded } from 'next/font/google'
+import localFont from 'next/font/local'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
-const inter = Inter({
-  subsets: ["latin"],
+// Self-hosted so builds don't depend on fetching from Google Fonts.
+const inter = localFont({
+  src: "./fonts/inter-latin.woff2",
   variable: "--font-inter",
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
 });
-const spaceMono = Space_Mono({
-  subsets: ["latin"],
+const spaceMono = localFont({
+  src: [
+    { path: "./fonts/space-mono-latin-400.woff2", weight: "400" },
+    { path: "./fonts/space-mono-latin-700.woff2", weight: "700" },
+  ],
   variable: "--font-space-mono",
-  weight: ["400", "700"],
 });
-const unbounded = Unbounded({
-  subsets: ["latin"],
+const unbounded = localFont({
+  src: "./fonts/unbounded-latin.woff2",
   variable: "--font-unbounded",
-  weight: ["600"],
+  weight: "600",
 });
 
 export const metadata: Metadata = {

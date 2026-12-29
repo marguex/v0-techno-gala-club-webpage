@@ -1,3 +1,4 @@
+import Image from "next/image"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { ServiceCard } from "@/components/service-card"
@@ -141,35 +142,39 @@ export default function HomePage() {
           <div className="grid gap-12 lg:grid-cols-2 lg:gap-20 items-center">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold text-cream">
-                About Marguex
+                About Our Founder
               </h2>
               <p className="mt-6 text-lg text-cream/80 leading-relaxed">
-                I&apos;m Marguex Gala, an operations and product leader who has spent the last decade making complicated things work, especially where technology, people, and compliance collide.
+                I&apos;m Marguex Gala, an operations and product leader who has spent the last 16 years building unique systems to make complicated things work simply, especially where innovation and compliance collide. My career journey has taken me through education, neuro-biochemistry, robotics, custom software orchestration, global life sciences innovation, and family business consulting. Through each new vertical, I ask the same thing - how can we do this better?
               </p>
               <p className="mt-4 text-lg text-cream/80 leading-relaxed">
-                I help mid-sized teams use AI with intent: aligning leadership, setting measurable priorities, and building workflows people can actually follow.
+                Now, I help mid-sized teams use AI with intent: aligning leadership with the company; building workflows people can actually follow; and getting &quot;the right people in the right seats&quot; so your team begins to use AI to augment their impact in a common direction, rather than using it to write you 40 page briefs that exacerbate your migraines.
               </p>
               <div className="mt-8 grid grid-cols-3 gap-8">
                 <div>
-                  <div className="text-3xl font-bold text-neon-cyan">10+</div>
-                  <div className="text-sm text-cream/60">Years in operations</div>
+                  <div className="text-3xl font-bold text-neon-cyan">12</div>
+                  <div className="text-sm text-cream/60">Years in technology operations</div>
                 </div>
                 <div>
-                  <div className="text-3xl font-bold text-neon-pink">AI</div>
-                  <div className="text-sm text-cream/60">Scaling with intent</div>
+                  <div className="text-3xl font-bold text-neon-pink">7</div>
+                  <div className="text-sm text-cream/60"><span className="block whitespace-nowrap">Years driving</span>{" "}<span className="block whitespace-nowrap">Functional AI</span></div>
                 </div>
                 <div>
-                  <div className="text-3xl font-bold text-neon-lime">7</div>
-                  <div className="text-sm text-cream/60">Layers to scale</div>
+                  <div className="text-3xl font-bold text-neon-lime">4</div>
+                  <div className="text-sm text-cream/60">Active Clients</div>
                 </div>
               </div>
             </div>
             <div className="relative">
               <div className="aspect-square rounded-2xl bg-teal-light/20 border border-teal-light/30 flex items-center justify-center">
                 <div className="text-center p-8">
-                  <div className="inline-flex h-20 w-20 items-center justify-center rounded-2xl bg-neon-pink/20 mb-6">
-                    <Layers className="h-10 w-10 text-neon-pink" />
-                  </div>
+                  <Image
+                    src="/images/marguex-gala.png"
+                    alt="Marguex Gala, founder of Techno Gala"
+                    width={446}
+                    height={446}
+                    className="mx-auto mb-6 h-48 w-48 rounded-full ring-4 ring-neon-pink/40 sm:h-72 sm:w-72"
+                  />
                   <p className="text-cream/80 text-lg font-medium">
                     Innovative solutions for modern challenges
                   </p>
